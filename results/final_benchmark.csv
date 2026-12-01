@@ -1,0 +1,4 @@
+Runtime,Images,Total_Time_s,Latency_ms,FPS,Model_Size_MB,Speedup_vs_PyTorch
+PyTorch,100,5.234,52.337,19.107,5.228,1.0
+ONNX Runtime,100,4.877,48.768,20.505,10.178,1.073
+OpenVINO CPU,100,4.843,48.428,20.649,10.316,1.081

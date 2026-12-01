@@ -1,0 +1,7 @@
+﻿ultralytics>=8.4.223
+torch>=2.15
+numpy
+opencv-python
+onnx
+onnxruntime
+openvino

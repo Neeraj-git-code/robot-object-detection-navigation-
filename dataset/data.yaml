@@ -1,0 +1,15 @@
+path: C:/Users/neeraj/Downloads/Robot_Object_Detection/dataset
+train: images/train
+val: images/val
+
+names:
+  0: car
+  1: traffic_sign
+  2: traffic_light
+  3: person
+  4: truck
+  5: bus
+  6: bike
+  7: rider
+  8: motor
+  9: train
